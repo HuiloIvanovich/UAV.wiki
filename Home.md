@@ -14,4 +14,4 @@ Basically it can maintain a stable flight at any time except take-offs and landi
 
 ## How to install it?
 
-Get the binaries from the releases page, put AutopilotDemoPlugin folder inside your X-Plane plugins folder and AutopilotDemo folder anywhere you want. Launch X-Plane, load at any airport inside the _default Cessna-172_** and launch the Autopilot.exe from AutopilotDemo folder.
+Get the binaries from the releases page, put AutopilotDemoPlugin folder inside your X-Plane plugins folder and AutopilotDemo folder anywhere you want. Launch X-Plane, load at any airport inside the _default_** _Cessna-172_** and launch the Autopilot.exe from the AutopilotDemo folder.
